@@ -68,6 +68,7 @@ tests/test_genai.py          tests for the GenAI layer (no API key needed)
 ## How to run (Windows)
 
 ```
+cd genai-enterprise-data-warehouse
 python -m venv venv
 venv\Scripts\activate
 pip install -r requirements.txt
