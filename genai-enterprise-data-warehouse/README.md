@@ -9,7 +9,7 @@ A small enterprise data warehouse built on the Superstore sales dataset (9,800 o
 with three things on top of it:
 
 1. **OLAP**: roll-up, drill-down, slice, dice and pivot on a star schema.
-2. **Data mining**: customer segmentation with RFM + K-Means.
+2. **Data mining**: customer segmentation with RFM + K-Means. 
 3. **GenAI**: ask questions in plain English; Claude writes the SQL, the warehouse runs it, and Claude
    explains the result (text-to-SQL).
 
