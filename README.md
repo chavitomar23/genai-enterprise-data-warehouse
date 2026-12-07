@@ -1,8 +1,5 @@
 # GenAI-Ready Enterprise Data Warehouse for Intelligent Business Analytics and Decision Support
 
-CSN447 Data Mining and Data Warehousing, Group 8
-Saloni Rayal (1000019830), Gayatri Semwal (1000019886), Chhavi Tomar (1000020315)
-
 ## What this project does
 
 A small enterprise data warehouse built on the Superstore sales dataset (9,800 order lines, 2015-2018),
